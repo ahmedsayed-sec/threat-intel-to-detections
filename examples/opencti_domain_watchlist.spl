@@ -1,0 +1,4 @@
+search (query IN ("malware-c2.example.com", "phish-login.example.org")) OR (dns_query IN ("malware-c2.example.com", "phish-login.example.org")) OR (domain IN ("malware-c2.example.com", "phish-login.example.org")) OR (cs_host IN ("malware-c2.example.com", "phish-login.example.org"))
+| eval ioc_feed="opencti", ioc_type="domain"
+| table _time, host, user, src_ip, dest_ip, query, url, Hashes, ioc_feed, count
+| sort -count
