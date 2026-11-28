@@ -1,0 +1,65 @@
+[
+  {
+    "type": "ipv4",
+    "value": "203.0.113.10",
+    "source": "AlienVault OTX",
+    "confidence": 75,
+    "valid_until": "2027-01-15T00:00:00.000Z"
+  },
+  {
+    "type": "ipv4",
+    "value": "203.0.113.11",
+    "source": "AbuseIPDB",
+    "confidence": 90,
+    "valid_until": "2027-02-01T00:00:00.000Z"
+  },
+  {
+    "type": "ipv6",
+    "value": "2001:db8::dead:beef",
+    "source": "AlienVault OTX",
+    "confidence": 65,
+    "valid_until": "2027-01-10T00:00:00.000Z"
+  },
+  {
+    "type": "domain",
+    "value": "malware-c2.example.com",
+    "source": "AlienVault OTX",
+    "confidence": 60,
+    "valid_until": "2027-01-20T00:00:00.000Z"
+  },
+  {
+    "type": "domain",
+    "value": "phish-login.example.org",
+    "source": "OpenPhish",
+    "confidence": 70,
+    "valid_until": "2026-12-15T00:00:00.000Z"
+  },
+  {
+    "type": "url",
+    "value": "http://malware-c2.example.com/gate.php",
+    "source": "URLhaus",
+    "confidence": 85,
+    "valid_until": "2026-12-31T00:00:00.000Z"
+  },
+  {
+    "type": "sha256",
+    "value": "44d88612fea8a8f36de82e1278abb02f4d67e5f7e7b0e0b0e0b0e0b0e0b0e0b0",
+    "source": "MalwareBazaar",
+    "confidence": 95,
+    "valid_until": "2027-06-01T00:00:00.000Z"
+  },
+  {
+    "type": "md5",
+    "value": "44d88612fea8a8f36de82e1278abb02f",
+    "source": "MalwareBazaar",
+    "confidence": 95,
+    "valid_until": "2027-06-01T00:00:00.000Z"
+  },
+  {
+    "type": "email",
+    "value": "unsupported-type@example.com",
+    "source": "demo",
+    "confidence": 50,
+    "valid_until": null
+  }
+]
