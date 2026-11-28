@@ -1,0 +1,6 @@
+| tstats summariesonly=false allow_old_summaries=true count FROM datamodel=Network_Traffic
+| rename All_traffic.* AS *
+search (src_ip IN ("203.0.113.10", "203.0.113.11")) OR (dest_ip IN ("203.0.113.10", "203.0.113.11")) OR (dst IN ("203.0.113.10", "203.0.113.11")) OR (dest IN ("203.0.113.10", "203.0.113.11"))
+| eval ioc_feed="opencti", ioc_type="ipv4"
+| table _time, host, user, src_ip, dest_ip, query, url, Hashes, ioc_feed, count
+| sort -count
